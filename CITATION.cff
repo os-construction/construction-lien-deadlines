@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link to the source page."
+title: "US mechanics lien deadlines (50 states + DC)"
+abstract: "Preliminary notice, lien and enforcement deadlines for private construction by US state, with statute citations and verification dates."
+type: dataset
+authors:
+  - name: "Construction OS, Inc. (os.construction)"
+    website: "https://os.construction"
+license: CC-BY-4.0
+url: "https://os.construction/resources/mechanics-lien-deadlines"
+date-released: "2026-11-18"
+keywords:
+  - mechanics lien
+  - construction law
+  - preliminary notice
+  - lien deadlines
+  - construction
