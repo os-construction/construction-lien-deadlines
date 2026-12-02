@@ -1,5 +1,7 @@
 # US mechanics lien deadlines (50 states + DC)
 
+Also published on [Hugging Face](https://huggingface.co/datasets/os-construction/construction-lien-deadlines) and [Kaggle](https://www.kaggle.com/datasets/osconstruction/us-mechanics-lien-deadlines-50-states-dc); this repository is the canonical copy.
+
 Preliminary notice, lien recording and enforcement deadlines for private commercial construction in every US state and DC, as structured data. Each row links to the statute and to the official legislature pages it was read from, and records the date it was verified.
 
 **General information, not legal advice.** Summaries leave out exceptions, and statutes change. Read the statute and talk to construction counsel before relying on a deadline. A field we could not confirm in the official statute text is `null`, never filled from memory or a secondary site.
