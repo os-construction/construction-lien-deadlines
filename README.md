@@ -7,7 +7,7 @@ Preliminary notice, lien recording and enforcement deadlines for private commerc
 **General information, not legal advice.** Summaries leave out exceptions, and statutes change. Read the statute and talk to construction counsel before relying on a deadline. A field we could not confirm in the official statute text is `null`, never filled from memory or a secondary site.
 
 - Interactive table and deadline calculator: **https://os.construction/resources/mechanics-lien-deadlines**
-- Data as of: verified 2026-11-18. Re-verified at least yearly.
+- Data as of: verified 2026-11-18; public-project bond summaries for 10 states (AR, HI, NV, NJ, NC, ND, PA, RI, WI, WY) and the Georgia affidavit-of-nonpayment note re-read in statute text 2026-12-10. Re-verified at least yearly.
 - Files: [`data/lien-deadlines.json`](data/lien-deadlines.json) (structured, with machine-readable clocks) and [`data/lien-deadlines.csv`](data/lien-deadlines.csv) (spreadsheet-friendly).
 
 ## What each row holds
@@ -17,7 +17,7 @@ Preliminary notice, lien recording and enforcement deadlines for private commerc
 | `preliminary_notice_required` | `yes`, `conditional`, `no`, or `null` if not verified |
 | `preliminary_notice`, `prime_contractor_lien`, `subcontractor_supplier_lien`, `enforcement` | Plain-English summary of the rule |
 | `*_clock` | The deadline as data: `{ n, unit: days\|months\|years\|monthDay, day?, from }`, where `from` is `first-furnishing`, `last-furnishing`, `completion`, `lien-recording`, `lien-deadline` or `notice-of-completion`. `null` when the rule doesn't reduce to one clock. |
-| `public_projects` | Summary, citation and link for public work (usually a payment-bond claim instead of a lien) |
+| `public_projects` | Summary, citation and link for public work (usually a payment-bond claim instead of a lien), plus its own `verified` date when it was re-read after the row |
 | `statute`, `statute_url`, `sources` | The citation and every official page read |
 | `verified` | Date the row was checked against the statute text |
 

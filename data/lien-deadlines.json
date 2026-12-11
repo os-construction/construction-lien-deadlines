@@ -176,9 +176,10 @@
         "from": "lien-recording"
       },
       "public_projects": {
-        "summary": "No liens on public property. Public construction contracts over the §22-9-203 threshold require a payment bond equal to the contract amount. A claimant with no contract with the bonded contractor must give the contractor and surety written notice within 90 days after its last labor or materials. Suit on the payment bond is due within 1 year after final payment or after the prime stops work, whichever comes first.",
+        "summary": "No liens on public property. Public construction contracts over $50,000 require a payment bond equal to the contract amount (Act 986 of 2021 replaced the old cross-reference to §22-9-203 with this fixed figure). A claimant with no contract with the bonded contractor must give the contractor and surety written notice within 90 days after its last labor or materials. Suit on the payment bond is due within 1 year after final payment or after the prime stops work, whichever comes first.",
         "cite": "Ark. Code §§18-44-503, 18-44-508 (as amended by Act 986 of 2021)",
-        "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT986.pdf"
+        "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT986.pdf",
+        "verified": "2026-12-10"
       },
       "statute": "Ark. Code §18-44-101 et seq.",
       "statute_url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2009%2FPublic%2FACT454.pdf",
@@ -623,7 +624,7 @@
           "url": "https://gov.georgia.gov/document/2020-signed-legislation/sb-315/download"
         }
       ],
-      "notes": "Verified from Georgia session-law text (signed HB 480 of 2021 and the SB 374 substitute of 2008). The current code on LexisNexis would not load. Liens must state that the lien expires 395 days after filing if no notice of commencement of lien action is filed (§ 44-14-367). A Notice to Contractor applies to claimants without privity when a notice of commencement is filed (§ 44-14-361.5), but its deadline could not be read in official text, so prelim summary is null. Public work (O.C.G.A. 13-10-60 et seq.) is null because no official text of §§ 13-10-63/13-10-65 was reachable.",
+      "notes": "Verified from Georgia session-law text (signed HB 480 of 2021 and the SB 374 substitute of 2008). The current code on LexisNexis would not load. Liens must state that the lien expires 395 days after filing if no notice of commencement of lien action is filed (§ 44-14-367). A Notice to Contractor applies to claimants without privity when a notice of commencement is filed (§ 44-14-361.5), but its deadline could not be read in official text, so prelim summary is null. Public work (O.C.G.A. 13-10-60 et seq.) is null because no official text of §§ 13-10-63/13-10-65 was reachable. Affidavit of nonpayment (§ 44-14-366, as amended by SB 315 of 2020, read in the signed act text 2026-12-10): a statutory lien waiver becomes binding on the earliest of receiving the stated payment, a separate written acknowledgment of payment in full, or 90 days after the waiver is signed (60 before SB 315), unless before those 90 days run the claimant files a claim of lien or files an affidavit of nonpayment in the county where the property is located. Within 7 days of filing the affidavit, send a copy to the owner by registered or certified mail or statutory overnight delivery, and to the contractor at the notice of commencement address if the claimant is not in privity with the owner and a notice of commencement was filed.",
       "verified": "2026-11-18",
       "source_page": "https://os.construction/resources/mechanics-lien-deadlines#georgia"
     },
@@ -648,9 +649,10 @@
       "enforcement": "The lien expires 3 months after the court enters the Order Directing Lien to Attach, unless an enforcement action is started within that time. This clock runs from the court order, not from the filing of the application.",
       "enforcement_clock": null,
       "public_projects": {
-        "summary": "No liens on public property. State construction contracts over $25,000 require a payment bond. Claimants give the contractor and surety written notice within 90 days after their last labor or material, and must sue within 1 year after that date.",
+        "summary": "No liens on public property. Construction contracts over $25,000 under the state procurement code require a payment bond and a performance bond, each 100% of the contract price. Claimants give the contractor and surety written notice within 90 days after their last labor or material, and must sue within 1 year after that date.",
         "cite": "HRS §103D-324",
-        "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0324.htm"
+        "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0324.htm",
+        "verified": "2026-12-10"
       },
       "statute": "HRS ch. 507, pt. II",
       "statute_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0507/HRS_0507-0043.htm",
@@ -1645,9 +1647,10 @@
         "from": "lien-recording"
       },
       "public_projects": {
-        "summary": "No liens on public property; contracts over $100,000 need a payment bond of at least 50% of the contract amount. Claimants without a contract with the prime notify the contractor within 30 days of first furnishing and again within 90 days of last furnishing; suit within 1 year after last furnishing.",
+        "summary": "No liens on public property; contracts over $100,000 need a payment bond and a performance bond, each at least 50% of the contract amount. Claimants without a contract with the prime notify the contractor within 30 days of first furnishing and again within 90 days of last furnishing; suit within 1 year after last furnishing.",
         "cite": "NRS 339.025-339.055",
-        "url": "https://www.leg.state.nv.us/NRS/NRS-339.html"
+        "url": "https://www.leg.state.nv.us/NRS/NRS-339.html",
+        "verified": "2026-12-10"
       },
       "statute": "NRS 108.221-108.246",
       "statute_url": "https://www.leg.state.nv.us/NRS/NRS-108.html",
@@ -1731,9 +1734,10 @@
         "from": "last-furnishing"
       },
       "public_projects": {
-        "summary": "Public works carry a payment bond. Beneficiaries without a direct contract with the prime should give the prime written notice before starting work; rights run only from the date of notice. Send the sureties a statement of the amount due within 1 year after last furnishing. Suit can be filed 90 days after the statement and no later than 1 year after last furnishing. The bond may be waived on local contracts up to $100,000 and State contracts up to $200,000.",
+        "summary": "Public works carry a payment and performance bond, in an amount the public body sets at up to 100% of the bid. Beneficiaries without a direct contract with the prime should give the prime written notice before starting work; rights run only from the date of notice. Send the sureties a statement of the amount due within 1 year after last furnishing. Suit can be filed 90 days after the statement and no later than 1 year after last furnishing. The bond may be waived on local contracts up to $100,000 and State contracts up to $200,000.",
         "cite": "N.J.S.A. 2A:44-143 to 2A:44-148",
-        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu"
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu",
+        "verified": "2026-12-10"
       },
       "statute": "N.J.S.A. 2A:44A-1 et seq. (Construction Lien Law)",
       "statute_url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu",
@@ -1906,9 +1910,10 @@
         "from": "last-furnishing"
       },
       "public_projects": {
-        "summary": "Claimants use the payment bond, which equals 100% of the contract and is required for each contract over $50,000 when the project's contracts total more than $300,000 ($500,000 for State agencies and UNC). A claimant with no contract with the prime gives the prime written notice within 120 days after last furnishing. Suit no earlier than 90 days after last furnishing, and within 1 year after last furnishing or final settlement with the contractor, whichever is later.",
+        "summary": "Claimants use the payment bond. A payment bond and a performance bond, each 100% of the contract, are required for each contract over $50,000 when the project's contracts total more than $300,000 ($500,000 for State agencies and UNC). A claimant with no contract with the prime gives the prime written notice within 120 days after last furnishing. Suit no earlier than 90 days after last furnishing, and within 1 year after last furnishing or final settlement with the contractor, whichever is later.",
         "cite": "G.S. 44A-25 to 44A-35",
-        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_44A/Article_3.html"
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_44A/Article_3.html",
+        "verified": "2026-12-10"
       },
       "statute": "G.S. ch. 44A, art. 2",
       "statute_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_44A/Article_2.html",
@@ -1955,9 +1960,10 @@
         "from": "lien-recording"
       },
       "public_projects": {
-        "summary": "No liens on public property; public improvements over $250,000 require a payment bond equal to the contract price. Claimants not paid within 90 days of completing their work may sue on the bond; those without a contract with the prime must give the contractor written notice by registered mail within 90 days after completing their contribution.",
-        "cite": "NDCC §§48-01.2-10, 48-01.2-11",
-        "url": "https://ndlegis.gov/cencode/t48c01-2.pdf"
+        "summary": "No liens on public property; public improvements over $250,000 require a bond of at least the contract price that secures both performance and payment. Claimants not paid within 90 days of completing their work may sue on the bond; those without a contract with the prime must give the contractor written notice by registered mail within 90 days after completing their contribution. Suit is barred unless started within 1 year after completion and acceptance of the project.",
+        "cite": "NDCC §§48-01.2-10 to 48-01.2-12",
+        "url": "https://ndlegis.gov/cencode/t48c01-2.pdf",
+        "verified": "2026-12-10"
       },
       "statute": "NDCC ch. 35-27",
       "statute_url": "https://ndlegis.gov/cencode/t35c27.pdf",
@@ -1971,7 +1977,7 @@
           "url": "https://ndlegis.gov/cencode/t48c01-2.pdf"
         }
       ],
-      "notes": "The 10-day pre-recording notice sits in §35-27-02(4), the subsection on persons contracting through a contractor or sub; sending it is prudent for every claimant. A statutory deadline to sue on the public bond was not found in ch. 48-01.2.",
+      "notes": "The 10-day pre-recording notice sits in §35-27-02(4), the subsection on persons contracting through a contractor or sub; sending it is prudent for every claimant. The public bond suit deadline (1 year after completion and acceptance) is in §48-01.2-12, read 2026-12-10.",
       "verified": "2026-11-18",
       "source_page": "https://os.construction/resources/mechanics-lien-deadlines#north-dakota"
     },
@@ -2191,9 +2197,10 @@
         "from": "lien-recording"
       },
       "public_projects": {
-        "summary": "No lien for work done for a purely public purpose. Prime contractors post a 100% payment bond on public contracts over $5,000. Claimants with no contract with the prime must give written notice to the prime within 90 days of last furnishing. Suit may be brought once 90 days pass after last furnishing unpaid, and must be filed within 1 year (42 Pa.C.S. §5523(3)).",
-        "cite": "Public Works Contractors' Bond Law of 1967, 8 P.S. §191 et seq.; 42 Pa.C.S. §5523",
-        "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1967&ActNum=0385.&SessInd=0"
+        "summary": "No lien for work done for a purely public purpose. Prime contractors post 100% performance and payment bonds on contracts over $10,000 with counties, municipalities, school districts and authorities (Act 385 §3.1, which supersedes the older $5,000 figure in §3), and over $100,000 with Commonwealth agencies (62 Pa.C.S. §903). Claimants with no contract with the prime must give written notice to the prime within 90 days of last furnishing. Suit may be brought once 90 days pass after last furnishing unpaid, and must be filed within 1 year (42 Pa.C.S. §5523(3)).",
+        "cite": "Public Works Contractors' Bond Law of 1967, 8 P.S. §191 et seq. (§3.1); 62 Pa.C.S. §903; 42 Pa.C.S. §5523",
+        "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=1967&ActNum=0385.&SessInd=0",
+        "verified": "2026-12-10"
       },
       "statute": "Mechanics' Lien Law of 1963, 49 P.S. §1101 et seq.",
       "statute_url": "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=1963&sessInd=0&actNum=497",
@@ -2240,9 +2247,10 @@
         "from": "lien-recording"
       },
       "public_projects": {
-        "summary": "No mechanics' liens on improvements built for, or land owned by, the state or a city or town. State contracts over $150,000 need a payment bond. Claimants without a direct contract with the prime must give the prime written notice by certified mail within 90 days of last furnishing; suit within 2 years of last furnishing (or the bond's longer limit).",
+        "summary": "No mechanics' liens on improvements built for, or land owned by, the state or a city or town. Road and bridge contracts over $150,000, and public building contracts, need a single bond of 50% to 100% of the contract price covering both performance and payment. Claimants without a direct contract with the prime must give the prime written notice by certified mail within 90 days of last furnishing; suit within 2 years of last furnishing (or the bond's longer limit).",
         "cite": "R.I. Gen. Laws §§ 34-28-31, 37-12-1, 37-12-2, 37-12-5",
-        "url": "http://webserver.rilegislature.gov/Statutes/TITLE37/37-12/INDEX.htm"
+        "url": "http://webserver.rilegislature.gov/Statutes/TITLE37/37-12/INDEX.htm",
+        "verified": "2026-12-10"
       },
       "statute": "R.I. Gen. Laws ch. 34-28",
       "statute_url": "http://webserver.rilegislature.gov/Statutes/TITLE34/34-28/INDEX.htm",
@@ -2792,9 +2800,10 @@
         "from": "lien-recording"
       },
       "public_projects": {
-        "summary": "Payment and performance bonds are required on state contracts over $369,000 and local contracts over $148,000 (over $74,000 locally, a bond or substitute payment assurance). Subs and suppliers must serve the prime written notice within 60 days of first furnishing (not needed for contracts of $5,000 or less or for subs listed in the prime's contract) and sue on the bond within 1 year after completion of the work. Claimants can also claim against public funds owed to the prime before the prime is paid (§ 779.15).",
+        "summary": "A payment and performance bond (penalty at least the contract price) is required on state contracts over $148,000 and local contracts over $74,000. Between those figures and $369,000 (state) or $148,000 (local), the state or the public body may accept a substitute payment assurance instead. Subs and suppliers must serve the prime written notice within 60 days of first furnishing (not needed for contracts of $5,000 or less or for subs listed in the prime's contract) and sue on the bond within 1 year after completion of the work. Claimants can also claim against public funds owed to the prime before the prime is paid (§ 779.15).",
         "cite": "Wis. Stat. §§ 779.14, 779.15",
-        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/779/I/14"
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/779/I/14",
+        "verified": "2026-12-10"
       },
       "statute": "Wis. Stat. ch. 779, subch. I",
       "statute_url": "https://docs.legis.wisconsin.gov/statutes/statutes/779/I",
@@ -2849,9 +2858,10 @@
         "from": "lien-recording"
       },
       "public_projects": {
-        "summary": "Public works contracts over $150,000 require a 100% payment and performance bond (smaller contracts may use another guarantee). Claimants sue on the bond, notifying the obligee, within 1 year after the public entity's date of final completion. No pre-suit notice deadline is set in the statute.",
-        "cite": "W.S. 16-6-112 to 16-6-117",
-        "url": "https://wyoleg.gov/statutes/compress/title16.pdf"
+        "summary": "Public works contracts over $150,000 require a 100% payment and performance bond (smaller contracts may use another guarantee). On those contracts, subcontractors and suppliers give the general contractor written notice of their right to bond protection within 60 days after first furnishing; missing it waives the protection if the contractor posted the required site sign and the specifications state the rule. Claimants sue on the bond, notifying the obligee, within 1 year after the public entity's date of final completion.",
+        "cite": "W.S. 16-6-112 to 16-6-117, 16-6-121",
+        "url": "https://wyoleg.gov/statutes/compress/title16.pdf",
+        "verified": "2026-12-10"
       },
       "statute": "W.S. 29-2-101 to 29-2-113",
       "statute_url": "https://wyoleg.gov/statutes/compress/title29.pdf",
